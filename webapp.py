@@ -136,7 +136,7 @@ if choice=="Login":
                     Hum=float(st.slider('Humidity Value', 14.0, 100.0))
                     Ph=float(st.slider('ph Value', 3.5, 10.0))
                     Rain=float(st.slider('rainfall Value', 20.0, 299.0))
-                    b2=st.button("Recommand")
+                    b2=st.button("Recommend")
                     model=pickle.load(open("model.pkl", "rb"))
                     tdata=[N,P,K,temp,Hum,Ph,Rain]                        
                     if b2:
